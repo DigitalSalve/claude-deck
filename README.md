@@ -124,7 +124,7 @@ docs              the design paper
 
 ## Status
 
-Built and in daily use; current release 1.0.6, 537 tests.
+Built and in daily use; current release 1.0.7, 537 tests.
 
 - Works today: everything listed under "What it does", the CLI, the status line, installers and the release workflow.
 - iTerm2 is the tested terminal. Terminal.app support exists in the scripts but is less tested.
