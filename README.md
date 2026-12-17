@@ -74,7 +74,7 @@ This is attributable and audited, not a privilege boundary: anything running as 
 
 **Typing compact and clear.** `scripts/self-console.sh` types the command into the target session's own terminal. It waits until the session's registry status reads idle before each line, and after `/compact` it waits for the compaction to finish before typing the wake note, so a session can schedule its own compact as the last thing it does in a turn. Text and Return are sent separately so a long wake note is submitted rather than read as a paste. It cannot see the input box: text you are typing in that tab when a line lands is sent with it.
 
-**Launch buttons.** The four buttons at the top open a Claude Code session in a new iTerm2 tab after asking which folder to run in. The picker lists recent folders (with the time of the last launch there), folders chosen through Other Folder…, and every git repository one level under each scan root; the … menu adds or removes roots. Search ranks name prefixes first, then substrings, then in-order characters (`cpb` finds `cheqpass-backend`). Home is one click in the footer. Resuming from the Recent tab matches the session's transcript folder back to a known folder and resumes inside it, since Claude Code only finds a session from its own project. Roots, chosen folders and recent launches live in `~/.claude/claudedeck-repos.json`.
+**Launch buttons.** The four buttons at the top open a Claude Code session in a new iTerm2 tab after asking which folder to run in. The picker lists recent folders (with the time of the last launch there), folders chosen through Other Folder…, and every git repository one level under each scan root; the … menu adds or removes roots. Search ranks name prefixes first, then substrings, then in-order characters (`cpb` finds `cheqpass-backend`). Home is one click in the bar under the search field. Resuming from the Recent tab matches the session's transcript folder back to a known folder and resumes inside it, since Claude Code only finds a session from its own project. Roots, chosen folders and recent launches live in `~/.claude/claudedeck-repos.json`.
 
 **Starting sessions.** `scripts/launch-session.sh` opens a session in a new iTerm2 or Terminal tab without taking focus from the tab you are in, or detached in GNU screen / tmux when the screen is locked.
 
@@ -124,7 +124,7 @@ docs              the design paper
 
 ## Status
 
-Built and in daily use; current release 1.0.6, 537 tests.
+Built and in daily use; current release 1.0.7, 537 tests.
 
 - Works today: everything listed under "What it does", the CLI, the status line, installers and the release workflow.
 - iTerm2 is the tested terminal. Terminal.app support exists in the scripts but is less tested.
